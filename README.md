@@ -1,4 +1,7 @@
-# Lease pool
+<picture>
+  <source media="(max-width: 650px)" srcset="Docs~/cover-mobile.svg">
+  <img src="Docs~/cover.svg" width="100%" alt="Lease pool">
+</picture>
 
 Bounded, prewarmed C# object pool with stale-handle protection and constant-time checkout.
 
