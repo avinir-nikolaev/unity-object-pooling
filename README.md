@@ -7,6 +7,12 @@ Bounded, prewarmed C# object pool with stale-handle protection and constant-time
 
 [![Core checks](https://github.com/avinir-nikolaev/unity-object-pooling/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/unity-object-pooling/actions/workflows/checks.yml)
 
+### Reuse one slot
+
+![A stale return cannot release the new lease.](Docs~/motion.svg)
+
+A stale return cannot release the new lease.
+
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
