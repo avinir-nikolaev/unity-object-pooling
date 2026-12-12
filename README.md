@@ -5,13 +5,13 @@
 
 Bounded, prewarmed C# object pool with stale-handle protection and constant-time checkout.
 
-[![Core checks](https://github.com/megaaivantrack-commits/unity-object-pooling/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/unity-object-pooling/actions/workflows/checks.yml)
+[![Core checks](https://github.com/avinir-nikolaev/unity-object-pooling/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/unity-object-pooling/actions/workflows/checks.yml)
 
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
 
-`https://github.com/megaaivantrack-commits/unity-object-pooling.git#v1.0.0`
+`https://github.com/avinir-nikolaev/unity-object-pooling.git#v1.0.0`
 
 ```csharp
 using Avinir.LeasePool;
@@ -33,4 +33,4 @@ Use on one thread. Supply a distinct object per factory call, reset its state be
 
 Run `dotnet run --project Checks~` with the .NET 10 SDK from a checkout. The [checks](Checks~/Program.cs) compile the same [source](Runtime/LeasePool.cs) as the Unity assembly. Unity skips folders ending in `~`.
 
-[More Unity projects](https://github.com/megaaivantrack-commits)
+[More Unity projects](https://github.com/avinir-nikolaev)
