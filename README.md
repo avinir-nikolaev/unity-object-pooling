@@ -2,6 +2,8 @@
 
 Bounded, prewarmed C# object pool with stale-handle protection and constant-time checkout.
 
+[![Core checks](https://github.com/megaaivantrack-commits/unity-object-pooling/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/unity-object-pooling/actions/workflows/checks.yml)
+
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
